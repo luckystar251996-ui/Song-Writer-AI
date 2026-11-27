@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="my">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101426">
+  <title>Song Writer AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">♫</span><span>Song Writer <b>AI</b></span></div>
+    <span class="badge">BETA</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <p class="eyebrow">YOUR PERSONAL MUSIC WORKSPACE</p>
+      <h1>သီချင်းတစ်ပုဒ်ကို<br><span>ကိုယ်ပိုင်အသံနဲ့</span> ဖန်တီးပါ</h1>
+      <p class="sub">သီချင်းစာသား၊ တီးလုံးနဲ့ ကိုယ်တိုင်ဆိုထားတဲ့ အသံဖိုင်တွေကို တစ်နေရာတည်းမှာ စီမံပါ။</p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading"><div><p class="eyebrow">01 / SONGWRITING</p><h2>သီချင်းစာသားရေးရန်</h2></div><span class="icon">✍</span></div>
+      <label for="topic">သီချင်းအကြောင်းအရာ</label>
+      <textarea id="topic" rows="3" placeholder="ဥပမာ - မိသားစုအတွက် ချစ်ခြင်းမေတ္တာ၊ အမှတ်တရ..."></textarea>
+      <div class="row">
+        <label class="field">သီချင်းစတိုင်
+          <select id="style"><option>Pop</option><option>R&B</option><option>Rock</option><option>Acoustic</option><option>မြန်မာသံစဉ်</option></select>
+        </label>
+        <label class="field">ခံစားချက်
+          <select id="mood"><option>ချစ်ခြင်း</option><option>ပျော်ရွှင်</option><option>လွမ်းဆွတ်</option><option>အားတက်ဖွယ်</option></select>
+        </label>
+      </div>
+      <button id="lyricBtn" class="primary">စာသားနမူနာ ဖန်တီးရန်</button>
+      <p id="lyricOutput" class="output" aria-live="polite">သီချင်းစာသားနမူနာကို ဒီနေရာမှာ ပြသပါမယ်။</p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading"><div><p class="eyebrow">02 / YOUR VOCAL</p><h2>မူရင်းအသံဖိုင် ထည့်ရန်</h2></div><span class="icon">🎙</span></div>
+      <p class="hint">ကိုယ်တိုင်ဆိုထားတဲ့ အသံဖိုင်ကို ရွေးပါ။ ဒီအစမ်းဗားရှင်းမှာ ဖိုင်ကို ဖုန်းထဲမှာပဲ preview လုပ်နိုင်ပါတယ်။</p>
+      <label class="upload" for="audioFile"><span>＋</span><b>အသံဖိုင်ရွေးရန်</b><small>MP3, WAV, M4A</small></label>
+      <input id="audioFile" type="file" accept="audio/*" hidden>
+      <p id="fileName" class="file-name">ဖိုင်မရွေးရသေးပါ</p>
+      <audio id="audioPreview" controls hidden></audio>
+      <div class="notice">မူရင်းလူ့အသံကို အစားမထိုးဘဲ ထိန်းသိမ်းရန် ဒီ App ရဲ့ အဓိကရည်ရွယ်ချက်ဖြစ်ပါတယ်။</div>
+    </section>
+
+    <section class="card">
+      <div class="section-heading"><div><p class="eyebrow">03 / INSTRUMENTS</p><h2>တီးလုံးတူရိယာ ရွေးရန်</h2></div><span class="icon">🎹</span></div>
+      <div class="instruments">
+        <label><input type="checkbox" checked> Piano</label>
+        <label><input type="checkbox"> Guitar</label>
+        <label><input type="checkbox"> Violin</label>
+        <label><input type="checkbox"> Flute</label>
+        <label><input type="checkbox"> Drums</label>
+        <label><input type="checkbox"> Bass</label>
+      </div>
+      <button id="mixBtn" class="secondary">ရွေးထားသော တူရိယာများကို ပြရန်</button>
+      <p id="mixOutput" class="output">တူရိယာများကို ရွေးချယ်ပါ။</p>
+    </section>
+
+    <footer>Song Writer AI · Early prototype · Your voice, your music.</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
