@@ -33,6 +33,29 @@
         </label>
       </div>
       <button id="lyricBtn" class="primary">စာသားနမူနာ ဖန်တီးရန်</button>
+            <div class="row">
+        <label class="field">အပိုင်း (Section)
+          <select id="sectionSelect">
+            <option>Intro</option>
+            <option>Verse</option>
+            <option>Chorus</option>
+            <option>Outro</option>
+          </select>
+        </label>
+        <label class="field">Key ပြောင်းရန်
+          <select id="keySelect">
+            <option>C Major</option>
+            <option>G Major</option>
+            <option>A Minor</option>
+            <option>D Minor</option>
+            <option>F Major</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">တီးလုံးအသံပမာဏ: <span id="volValue">80%</span>
+        <input id="accompanimentVol" type="range" min="0" max="100" value="80">
+      </label>
       <p id="lyricOutput" class="output" aria-live="polite">သီချင်းစာသားနမူနာကို ဒီနေရာမှာ ပြသပါမယ်။</p>
     </section>
 
