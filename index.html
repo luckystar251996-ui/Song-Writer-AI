@@ -42,20 +42,7 @@
             <option>Outro</option>
           </select>
         </label>
-        <label class="field">Key ပြောင်းရန်
-          <select id="keySelect">
-            <option>C Major</option>
-            <option>G Major</option>
-            <option>A Minor</option>
-            <option>D Minor</option>
-            <option>F Major</option>
-          </select>
-        </label>
-      </div>
-
-      <label class="field">တီးလုံးအသံပမာဏ: <span id="volValue">80%</span>
-        <input id="accompanimentVol" type="range" min="0" max="100" value="80">
-      </label>
+        
       <p id="lyricOutput" class="output" aria-live="polite">သီချင်းစာသားနမူနာကို ဒီနေရာမှာ ပြသပါမယ်။</p>
     </section>
 
@@ -94,6 +81,20 @@
         <button id="playAccompBtn" type="button" class="secondary">AI တီးလုံး</button>
         <button id="playBothBtn" type="button" class="primary">နှစ်ခုတွဲ နားထောင်ရန်</button>
       </div>
+          <label class="field">Key ပြောင်းရန်
+          <select id="keySelect">
+            <option>C Major</option>
+            <option>G Major</option>
+            <option>A Minor</option>
+            <option>D Minor</option>
+            <option>F Major</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">တီးလုံးအသံပမာဏ: <span id="volValue">80%</span>
+        <input id="accompanimentVol" type="range" min="0" max="100" value="80">
+      </label>
       <p id="monitorStatus" class="output">မူရင်းဆိုသံကို မပြောင်းလဲဘဲ တီးလုံးနှင့် တွဲနားထောင်နိုင်ပါသည်။</p>
       <div class="row">
         <button id="exportWavBtn" type="button" class="secondary">WAV ထုတ်ယူရန်</button>
